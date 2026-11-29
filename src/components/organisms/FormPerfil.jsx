@@ -50,7 +50,7 @@ function FormPerfil(props) {
       referencia: referencia.trim()
     };
 
-    ClienteService.guardar(actualizado).then(function () {
+    ClienteService.guardarPerfil(actualizado).then(function () {
       localStorage.setItem("usuario", JSON.stringify(actualizado));
       localStorage.setItem("telefono", actualizado.telefono);
       localStorage.setItem("direccion", actualizado.direccion);

@@ -50,6 +50,23 @@ class ClienteService {
     });
   }
 
+  guardarPerfil(datos) {
+    if (!localStorage.getItem("token") || localStorage.getItem("esAdmin") === "si") {
+      return this.guardar(datos);
+    }
+
+    var self = this;
+    return api.get("/v1/clientes/actual").then(function (res) {
+      var id = res.data && res.data.id;
+      if (!id) {
+        throw new Error("La respuesta del cliente actual no incluye un ID.");
+      }
+
+      localStorage.setItem("clienteId", id);
+      return self.actualizar(id, datos);
+    });
+  }
+
   guardar(datos) {
     var id = localStorage.getItem("clienteId");
     var self = this;
