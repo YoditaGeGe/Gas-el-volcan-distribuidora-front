@@ -34,4 +34,4 @@ Chillán, Región de Ñuble, Chile.
 ## Características principales
 - **Interfaz y navegación:** Construida con React, React Router, React Bootstrap y CSS personalizado.
 - **Vistas y roles:** Catálogo de productos, carrito de compras, favoritos, registro/inicio de sesión, perfil de cliente y panel de administración con control de acceso por rol (`ADMIN` y `CLIENTE`).
-- **Comunicación con API:** Integración con el backend mediante **Axios** (`http://localhost:8080/api`) con persistencia de sesión e inyección automática de tokens **JWT**.
+- **Comunicación API:** Integración con el backend mediante **Axios** (`http://localhost:8080/api`) con persistencia de sesión e inyección automática de tokens **JWT**.
